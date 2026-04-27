@@ -1,0 +1,29 @@
+---
+title: "RAG for Quarto"
+---
+
+## `ragnar` and Quarto
+
+```{r}
+library(ragnar)
+library(tidyverse)
+```
+
+```{r}
+# single embed function for consistency
+embed_fn <- \(x) ragnar::embed_openai(x, model = "text-embedding-3-large")
+
+# small helper to create stores using the shared embed function
+create_store <- function(location, overwrite = FALSE) {
+  ragnar_store_create(location, embed = embed_fn, overwrite = overwrite)
+}
+```
+
+## creating the store
+
+```{r}
+# store_location_large <- "quarto_large.ragnar.duckdb"
+store_location <- "quarto.ragnar.duckdb"
+store <- create_store(store_location, overwrite = TRUE)
+paths <- ragnar_find_links("https://quarto.org/", depth = 3, validate = TRUE)
+```
