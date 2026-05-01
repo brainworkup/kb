@@ -1,0 +1,16 @@
+*.duckdb.wal
+.history/
+.quarto/
+.vscode/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Renviron.site
+.Rprofile
+.Rprofile.site
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"dbcode.connections": [
+			{
+				"connectionId": "CwVTBZ9AObw6Li0mcGrb2",
+				"name": "typst.ragnar.duckdb",
+				"driver": "duckdb",
+				"connectionType": "socket",
+				"socket": "typst/typst.ragnar.duckdb",
+				"driverOptions": {
+					"fileSearchPath": "database",
+					"extensions": []
+				},
+				"readOnly": false,
+				"postConnectionSqlType": "inline",
+				"pinnedConnectionTimeout": "0"
+			}
+		]
+	}
+}
